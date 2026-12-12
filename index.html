@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HIBISCUS ANALYZER - 30φ設定判別ツール</title>
+<style>
+  :root { --bg:#1A050A; --bg2:#2E0912; --panel:rgba(20,6,10,.82); --gold:#D4AF37; --gold-l:#F5E6AD; --plat:#D8DEE4; --txt:#F4EFE4; --mut:#A89880; --line:rgba(212,175,55,.28); }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", sans-serif; background: radial-gradient(900px 500px at 50% -10%, var(--bg2), transparent 60%), linear-gradient(180deg, var(--bg2), var(--bg) 45%, #0d0306); color: var(--txt); line-height: 1.8; padding: 32px 16px 64px; }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header { text-align: center; margin-bottom: 28px; }
+  .emblem { width: 84px; height: 84px; border-radius: 18px; border: 2px solid var(--gold); object-fit: cover; margin-bottom: 12px; box-shadow: 0 0 24px rgba(212,175,55,.35); }
+  h1 { font-size: 22px; color: var(--gold-l); letter-spacing: .08em; }
+  .sub { font-size: 12px; color: var(--mut); margin-top: 6px; }
+  .hero { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 22px 20px; margin-bottom: 16px; }
+  .hero p { font-size: 13.5px; color: #e6dcc8; }
+  .links { display: flex; flex-direction: column; gap: 10px; }
+  .links a { display: block; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; color: var(--gold-l); text-decoration: none; font-size: 14px; font-weight: 700; }
+  .links a small { display: block; color: var(--mut); font-weight: 500; font-size: 11px; margin-top: 3px; }
+  .links a:active { transform: scale(.99); }
+  .meta { font-size: 11px; color: var(--mut); text-align: center; margin-top: 24px; }
+  .meta a { color: var(--gold); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="emblem" src="assets/hg-kairi-logo.jpg" alt="Hg kairi">
+    <h1>HIBISCUS ANALYZER</h1>
+    <div class="sub">30φ沖スロ・ハイビスカス系スペック対応 設定判別・確率計算ツール</div>
+  </header>
+  <div class="hero">
+    <p>本アプリは、パチスロの実戦データ（総ゲーム数・BIG/REG回数・ランプ・小役カウント・差枚数など）をもとに、統計確率に基づく設定判別・期待収支の目安を表示する分析ツールです。すべての機能をアプリ本体のご購入後、制限なくご利用いただけます。</p>
+  </div>
+  <div class="links">
+    <a href="terms.html">利用規約（EULA）<small>サービス利用条件・課金・免責事項</small></a>
+    <a href="privacy.html">プライバシーポリシー<small>個人情報・データの取り扱いについて</small></a>
+    <a href="support.html">サポート・お問い合わせ<small>使い方・不具合・購入復元のご案内</small></a>
+  </div>
+  <div class="meta">
+    Bundle ID: com.kairi.hibiscus.analyzer<br>
+    © 2026 kairi — All rights reserved.
+  </div>
+</div>
+</body>
+</html>
